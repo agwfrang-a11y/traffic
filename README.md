@@ -9,8 +9,8 @@ and push alerts with sound for problems on the daily route. A plain web app (no 
 - **Settings**: choose Apple Maps, Google Maps or Waze for directions, and see how alerts are set up.
 
 ## How it updates (free)
-- `.github/workflows/cameras.yml` refreshes `data/cameras.json` from the GoSafe camera map twice a day.
-- `.github/workflows/traffic.yml` refreshes `data/incidents.json` hourly on weekdays (Traffic Wales feeds, plus TomTom when a key is set),
+- `.github/workflows/cameras.yml` refreshes `data/cameras.json` from the GoSafe camera map five times a day.
+- `.github/workflows/traffic.yml` refreshes `data/incidents.json` every 30 minutes from 5am to 10pm (Traffic Wales feeds, plus TomTom when a key is set),
   Push alerts (ntfy) for the route and work area are sent by a separate private repository, so the route never appears here.
 - Optional secret `TOMTOM_KEY`: a free TomTom key adds local-road incidents.
 

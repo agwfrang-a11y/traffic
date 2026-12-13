@@ -78,6 +78,18 @@ function areaChips(){
   return `<div class="chips">${all.map(a => `<button class="day${S.area === a.id ? ' on' : ''}" data-area="${esc(a.id)}">${esc(a.name)}</button>`).join('')}</div>`;
 }
 
+/* ---------- Freshness ---------- */
+const mins = iso => (Date.now() - new Date(iso)) / 60000;
+function freshness(){
+  if (!S.inc || !S.cams) return '';
+  const stale = mins(S.inc.updated) > 90;
+  return `<p class="fresh${stale ? ' stale' : ''}">Traffic checked <b>${esc(ago(S.inc.updated))}</b> · Cameras <b>${esc(ago(S.cams.updated))}</b>${stale ? '<br>Traffic data is over 90 minutes old. Tap ⟳ to get the newest.' : ''}</p>`;
+}
+function toast(msg){
+  let t = $('#toast'); if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 3500);
+}
+
 /* ---------- Now ---------- */
 function incidentItem(i){
   const k = KIND[i.kind] || KIND.incident;
@@ -105,13 +117,13 @@ function renderNow(){
     ? `<div class="status bad"><div class="big">⚠️</div><div><b>${live.length} live issue${live.length > 1 ? 's' : ''}${serious ? `, ${serious} serious` : ''}</b><span>Checked ${esc(ago(S.inc.updated))}</span></div></div>`
     : `<div class="status ok"><div class="big">✅</div><div><b>No live problems reported</b><span>Checked ${esc(ago(S.inc.updated))}</span></div></div>`;
   const vansNew = (S.cams?.newSinceLast || []).length;
-  return `${areaChips()}${status}
+  return `${areaChips()}${freshness()}${status}
     ${S.inc.errors?.length ? `<p class="note">Some sources didn't respond last time: ${esc(S.inc.errors.join('; '))}</p>` : ''}
     ${vansNew ? `<p class="note">${vansNew} new camera site${vansNew > 1 ? 's' : ''} added since the last refresh. <a href="#cameras" style="color:var(--accent)">See cameras</a></p>` : ''}
     <h2 class="sec">Live now <small>${live.length}</small></h2>
     ${live.map(incidentItem).join('') || `<p class="note">Nothing live in ${S.area === 'all' ? 'Cardiff or Newport' : esc(areaName(S.area))} right now.</p>`}
     <details class="more"><summary>Planned roadworks and closures (${planned.length})</summary>${planned.map(incidentItem).join('') || '<p class="note">None listed.</p>'}</details>
-    <p class="updated">Sources: ${esc((S.inc.sources || []).join(', '))}. Updated hourly on weekdays.</p>`;
+    <p class="updated">Sources: ${esc((S.inc.sources || []).join(', '))}. Traffic updates every 30 minutes from 5am to 10pm.</p>`;
 }
 
 /* ---------- Cameras ---------- */
@@ -274,8 +286,8 @@ function renderSettings(){
     <li>Tap +, and subscribe to the private topic name Claude sent you.</li>
     <li>That's it. A morning check arrives just after 6am on weekdays.</li></ol>
     <h3>Data</h3>
-    <p>Cameras: GoSafe camera map, refreshed twice a day${S.cams ? ` (last ${esc(ago(S.cams.updated))})` : ''}.<br>
-    Traffic: Traffic Wales${(S.inc?.sources || []).includes('TomTom') ? ' and TomTom' : ''}, checked hourly on weekdays${S.inc ? ` (last ${esc(ago(S.inc.updated))})` : ''}.</p>
+    <p>Cameras: GoSafe camera map, refreshed five times a day${S.cams ? ` (last ${esc(ago(S.cams.updated))})` : ''}.<br>
+    Traffic: Traffic Wales${(S.inc?.sources || []).includes('TomTom') ? ' and TomTom' : ''}, checked every 30 minutes from 5am to 10pm${S.inc ? ` (last ${esc(ago(S.inc.updated))})` : ''}.</p>
     <p>Covers: ${esc(S.areas.map(a => a.name).join(', '))}. More areas can be added later.</p>
   </div>`;
 }
@@ -319,6 +331,7 @@ document.addEventListener('click', e => {
 document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; rerenderList(); } });
 $('#refresh').addEventListener('click', async () => {
   const b = $('#refresh'); b.classList.add('spin'); await load(true); b.classList.remove('spin'); render();
+  toast(S.err ? 'Could not reach the server. Check your signal.' : `Up to date: traffic checked ${ago(S.inc.updated)}, cameras ${ago(S.cams.updated)}`);
 });
 window.addEventListener('hashchange', render);
 document.addEventListener('visibilitychange', async () => { if (!document.hidden) { await load(); render(); } });

@@ -1,8 +1,7 @@
 name: Traffic check
 on:
   schedule:
-    - cron: '10 5-16 * * 1-5'     # hourly on weekdays (UTC). Alerts are sent from the private traffic-alerts repo.
-    - cron: '20 8,13,18 * * 0,6'  # a few refreshes at weekends, no alerts
+    - cron: '*/30 5-22 * * *'     # every 30 minutes, 5am-10pm UTC, every day. Alerts are sent from the private traffic-alerts repo.
   workflow_dispatch:
 permissions:
   contents: write
