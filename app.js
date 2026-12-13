@@ -143,7 +143,10 @@ function renderMap(){
   return `${areaChips()}<div class="legend">
     <span><i style="background:#d7262f"></i>Accident or closure</span><span><i style="background:#f59f00"></i>Traffic or hazard</span>
     <span><i style="background:#868e96"></i>Roadworks</span><span><i style="background:#7048e8"></i>Mobile van site</span><span><i style="background:#1c7ed6"></i>Fixed or other camera</span></div>
-    <div id="map"></div>`;
+    <div class="chips"><button class="day drive-btn${D.on ? ' on' : ''}" id="drive">${D.on ? '■ Stop drive mode' : '▶︎ Start drive mode'}</button></div>
+    <div id="map"></div>
+    <div id="dbanner" class="dbanner" hidden></div>
+    <div id="dbar" class="dbar"${D.on ? '' : ' hidden'}></div>`;
 }
 function drawMap(){
   if (!window.L) { setTimeout(drawMap, 300); return; }
@@ -152,6 +155,7 @@ function drawMap(){
   const areas = S.area === 'all' ? S.areas : S.areas.filter(a => a.id === S.area);
   const b = areas.reduce((b, a) => [Math.min(b[0], a.bbox[0]), Math.min(b[1], a.bbox[1]), Math.max(b[2], a.bbox[2]), Math.max(b[3], a.bbox[3])], [90, 180, -90, -180]);
   const map = S.map = L.map(el, {zoomControl:false}).fitBounds([[b[0], b[1]], [b[2], b[3]]]);
+  map.on('dragstart', () => { D.follow = false; });
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'© OpenStreetMap'}).addTo(map);
   const dot = (color, size = 16) => L.divIcon({className:'', html:`<div class="mk" style="background:${color};width:${size}px;height:${size}px"></div>`, iconSize:[size, size]});
   const pop = (title, sub, la, lo) => `<b>${esc(title)}</b><br>${esc(sub)}${navLinks(la, lo, title)}`;
@@ -163,14 +167,107 @@ function drawMap(){
     L.marker([i.lat, i.lon], {icon:dot(k.color, i.active ? 20 : 14), zIndexOffset:1000})
       .bindPopup(pop(`${k.label}${i.road ? ': ' + i.road : ''}`, i.title, i.lat, i.lon)).addTo(map);
   }
-  if (S.here) L.circleMarker(S.here, {radius:7, color:'#fff', weight:2, fillColor:'#1c7ed6', fillOpacity:1}).addTo(map);
+  if (S.here && !D.on) L.circleMarker(S.here, {radius:7, color:'#fff', weight:2, fillColor:'#1c7ed6', fillOpacity:1}).addTo(map);
+  D.me = null;
+  if (D.on && D.last) driveUpdate(D.last);
 }
+
+/* ---------- Drive mode: follow GPS and warn before cameras ---------- */
+// Works only while the app is open with the screen on. Mobile van sites are published sites, not live vans.
+const D = {on:false, watch:null, wake:null, warned:new Map(), last:null, prev:null, me:null, audio:null, follow:true};
+const bearing = (aLat, aLon, bLat, bLon) => {
+  const r = d => d * Math.PI / 180, y = Math.sin(r(bLon - aLon)) * Math.cos(r(bLat));
+  const x = Math.cos(r(aLat)) * Math.sin(r(bLat)) - Math.sin(r(aLat)) * Math.cos(r(bLat)) * Math.cos(r(bLon - aLon));
+  return (Math.atan2(y, x) * 180 / Math.PI + 360) % 360;
+};
+const angleDiff = (a, b) => Math.abs(((a - b + 540) % 360) - 180);
+function beep(urgent){
+  try {
+    const ctx = D.audio; if (!ctx) return;
+    const tones = urgent ? [880, 660, 880, 660] : [880, 660];
+    tones.forEach((f, i) => {
+      const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + i * 0.22;
+      o.frequency.value = f; o.type = 'square'; g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.35, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.2);
+      o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.21);
+    });
+  } catch {}
+}
+function say(text){
+  try { if (!store.get('voice', true) || !window.speechSynthesis) return;
+    const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch {}
+}
+async function keepAwake(){
+  try { if ('wakeLock' in navigator && !document.hidden) D.wake = await navigator.wakeLock.request('screen'); } catch { D.wake = null; }
+}
+function driveStart(){
+  if (!navigator.geolocation) { alertBar('This phone did not allow location.'); return; }
+  try { D.audio = D.audio || new (window.AudioContext || window.webkitAudioContext)(); D.audio.resume(); } catch {}
+  say(''); // unlocks speech on iPhone (needs a tap)
+  D.on = true; D.warned.clear(); D.follow = true; D.prev = null; D.last = null;
+  D.watch = navigator.geolocation.watchPosition(driveUpdate, () => alertBar('Location is off. Allow location for Safari or this app in Settings.'),
+    {enableHighAccuracy:true, maximumAge:1000, timeout:15000});
+  keepAwake(); render();
+}
+function driveStop(){
+  if (D.watch != null) navigator.geolocation.clearWatch(D.watch);
+  try { D.wake?.release(); } catch {}
+  Object.assign(D, {on:false, watch:null, wake:null, last:null, prev:null, me:null});
+  if (location.hash === '#map' || location.hash === '') render();
+}
+function alertBar(msg){ const b = $('#dbar'); if (b) { b.hidden = false; b.textContent = msg; } }
+function driveUpdate(pos){
+  const c = pos.coords, here = [c.latitude, c.longitude];
+  // Heading: use the phone's when moving, else work it out from the last fix.
+  let head = isFinite(c.heading) && c.heading >= 0 && c.speed > 1 ? c.heading : null;
+  if (head == null && D.prev && km(D.prev[0], D.prev[1], here[0], here[1]) > 0.015) head = bearing(D.prev[0], D.prev[1], here[0], here[1]);
+  if (!D.prev || km(D.prev[0], D.prev[1], here[0], here[1]) > 0.015) D.prev = here;
+  const mph = isFinite(c.speed) && c.speed >= 0 ? c.speed * 2.237 : null;
+  D.last = pos;
+  if (S.map && window.L) {
+    if (!D.me) D.me = L.circleMarker(here, {radius:9, color:'#fff', weight:3, fillColor:'#1c7ed6', fillOpacity:1}).addTo(S.map);
+    else D.me.setLatLng(here);
+    if (D.follow) S.map.setView(here, Math.max(S.map.getZoom(), 15), {animate:true});
+  }
+  // Look ahead further at higher speeds: about 30 seconds, between 300 m and 900 m.
+  const ahead = Math.min(0.9, Math.max(0.3, (c.speed || 0) * 30 / 1000));
+  let next = null;
+  for (const cam of (S.cams?.cameras || [])) {
+    if (!S.camTypes.includes(cam.type)) continue;
+    const d = km(here[0], here[1], cam.lat, cam.lon);
+    if (d > 1.5) { if (D.warned.has(cam.id) && d > 2) D.warned.delete(cam.id); continue; }
+    const inFront = head == null || angleDiff(head, bearing(here[0], here[1], cam.lat, cam.lon)) < 50;
+    if (d <= ahead && inFront && (!next || d < next.d)) next = {cam, d};
+  }
+  const bar = $('#dbar');
+  if (bar) { bar.hidden = false; bar.innerHTML = `<b>${mph == null ? '--' : Math.round(mph)}</b> mph · Drive mode on${D.wake ? '' : ' · keep the screen on'}`; }
+  const ban = $('#dbanner');
+  if (!next) { if (ban) ban.hidden = true; return; }
+  const {cam, d} = next, t = CAM[cam.type];
+  if (ban) {
+    ban.hidden = false;
+    ban.className = 'dbanner' + (mph && cam.limit && mph > cam.limit + 1 ? ' over' : '');
+    ban.innerHTML = `<div class="dic">${t.icon}</div><div><b>${esc(t.label)}${cam.limit ? ` · ${esc(cam.limit)} mph` : ''}</b><span>${esc(cam.name)}</span></div><div class="dd">${esc(miles(d))}</div>`;
+  }
+  if (!D.warned.has(cam.id)) {
+    D.warned.set(cam.id, Date.now());
+    const over = mph && cam.limit && mph > cam.limit + 1;
+    beep(over);
+    if (navigator.vibrate) navigator.vibrate([200, 100, 200]);
+    say(`${cam.type === 'mobile' ? 'Mobile camera site' : t.label} ahead.${cam.limit ? ` ${cam.limit} limit.` : ''}`);
+  }
+}
+document.addEventListener('visibilitychange', () => { if (D.on && !document.hidden) keepAwake(); });
 
 /* ---------- Settings ---------- */
 function renderSettings(){
   const navs = Object.entries(NAV).map(([k, n]) => `<button class="day${S.nav === k ? ' on' : ''}" data-nav="${k}">${esc(n.name)}</button>`).join('');
   return `<div class="set">
     <h3>Open places in</h3><div class="radio">${navs}</div>
+    <h3>Drive mode voice</h3><div class="radio">
+      <button class="day${store.get('voice', true) ? ' on' : ''}" data-voice="on">Beep and speak</button>
+      <button class="day${store.get('voice', true) ? '' : ' on'}" data-voice="off">Beep only</button></div>
+    <p>Drive mode (on the Map tab) follows you and warns about cameras about 30 seconds ahead. It only works while the app is open and the screen is on, and your ring/silent switch must be on ring to hear it. Mobile van sites are places vans may use, not live vans.</p>
     <h3>Alerts on your iPhone</h3>
     <p>Alerts come through the free <b>ntfy</b> app, with a sound, when something affects your route or Newport work area on weekdays.</p>
     <ol><li>Install <a href="https://apps.apple.com/app/ntfy/id1625396347" style="color:var(--accent)">ntfy from the App Store</a> and allow notifications.</li>
@@ -188,6 +285,7 @@ const VIEWS = {now:renderNow, cameras:renderCameras, map:renderMap, settings:ren
 function render(){
   const tab = (location.hash.slice(1) || 'now');
   const view = VIEWS[tab] ? tab : 'now';
+  if (view !== 'map' && D.on) driveStop();
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.tab === view));
   $('#view').innerHTML = (S.err ? `<p class="note">${esc(S.err)}</p>` : '') + VIEWS[view]();
   if (view === 'map') drawMap();
@@ -200,6 +298,7 @@ function rerenderList(){ // keep the search box focused while typing
 }
 
 document.addEventListener('click', e => {
+  if (e.target.closest('#dbar') && D.on) { D.follow = true; if (D.last) driveUpdate(D.last); return; }
   const t = e.target.closest('button'); if (!t) return;
   if (t.dataset.area) { S.area = t.dataset.area; store.set('area', S.area); render(); }
   else if (t.dataset.ctype) {
@@ -208,6 +307,8 @@ document.addEventListener('click', e => {
     store.set('camTypes', S.camTypes); render();
   }
   else if (t.dataset.nav) { S.nav = t.dataset.nav; store.set('nav', S.nav); render(); }
+  else if (t.dataset.voice) { store.set('voice', t.dataset.voice === 'on'); render(); }
+  else if (t.id === 'drive') { D.on ? driveStop() : driveStart(); }
   else if (t.id === 'near') {
     if (S.here) { S.here = null; render(); return; }
     t.textContent = '📍 Finding you…';

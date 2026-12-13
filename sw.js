@@ -1,5 +1,5 @@
 // Caches the app shell so it opens instantly and offline. Live data is always fetched fresh.
-const CACHE = 'traffic-v1';
+const CACHE = 'traffic-v2';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
