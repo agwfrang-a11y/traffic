@@ -90,6 +90,42 @@ function toast(msg){
   t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 3500);
 }
 
+/* ---------- Update now: ask GitHub to run a fresh check (needs Andrew's key, kept only on this phone) ---------- */
+const REPO = 'agwfrang-a11y/traffic';
+const GH = 'https://api.github.com/repos/' + REPO;
+let updating = false;
+async function updateNow(){
+  const key = store.get('ghkey', '');
+  if (!key) { location.hash = '#settings'; toast('Add your update key in Settings first.'); return; }
+  if (updating) return;
+  updating = true; render();
+  const h = {Authorization:`Bearer ${key}`, Accept:'application/vnd.github+json', 'X-GitHub-Api-Version':'2022-11-28'};
+  const before = S.inc?.updated || '';
+  try {
+    for (const wf of ['traffic.yml', 'cameras.yml']) {
+      const r = await fetch(`${GH}/actions/workflows/${wf}/dispatches`, {method:'POST', headers:{...h, 'Content-Type':'application/json'}, body:JSON.stringify({ref:'main'})});
+      if (r.status === 401 || r.status === 403 || r.status === 404) throw new Error('key');
+      if (!r.ok) throw new Error('gh');
+    }
+    toast('Checking now. This takes about a minute…');
+    const get = async f => { const r = await fetch(`${GH}/contents/data/${f}?t=${Date.now()}`, {headers:{...h, Accept:'application/vnd.github.raw+json'}, cache:'no-store'}); return r.ok ? r.json() : null; };
+    for (let i = 0; i < 24; i++) {          // poll for up to 4 minutes
+      await new Promise(r => setTimeout(r, 10000));
+      const inc = await get('incidents.json');
+      if (inc && inc.updated > before) {
+        S.inc = inc;
+        await new Promise(r => setTimeout(r, 8000));
+        const cams = await get('cameras.json'); if (cams) S.cams = cams;
+        updating = false; render(); toast('Updated just now.'); return;
+      }
+    }
+    toast('Still running. Tap ⟳ in a minute to see it.');
+  } catch (e) {
+    toast(e.message === 'key' ? 'Your update key did not work. Check it in Settings.' : 'Could not reach GitHub. Check your signal.');
+  }
+  updating = false; render();
+}
+
 /* ---------- Now ---------- */
 function incidentItem(i){
   const k = KIND[i.kind] || KIND.incident;
@@ -117,7 +153,8 @@ function renderNow(){
     ? `<div class="status bad"><div class="big">⚠️</div><div><b>${live.length} live issue${live.length > 1 ? 's' : ''}${serious ? `, ${serious} serious` : ''}</b><span>Checked ${esc(ago(S.inc.updated))}</span></div></div>`
     : `<div class="status ok"><div class="big">✅</div><div><b>No live problems reported</b><span>Checked ${esc(ago(S.inc.updated))}</span></div></div>`;
   const vansNew = (S.cams?.newSinceLast || []).length;
-  return `${areaChips()}${freshness()}${status}
+  return `${areaChips()}${freshness()}
+    <div class="chips"><button class="day upd" id="updnow"${updating ? ' disabled' : ''}>${updating ? '⏳ Checking now…' : '⚡ Update now'}</button></div>${status}
     ${S.inc.errors?.length ? `<p class="note">Some sources didn't respond last time: ${esc(S.inc.errors.join('; '))}</p>` : ''}
     ${vansNew ? `<p class="note">${vansNew} new camera site${vansNew > 1 ? 's' : ''} added since the last refresh. <a href="#cameras" style="color:var(--accent)">See cameras</a></p>` : ''}
     <h2 class="sec">Live now <small>${live.length}</small></h2>
@@ -276,6 +313,10 @@ function renderSettings(){
   const navs = Object.entries(NAV).map(([k, n]) => `<button class="day${S.nav === k ? ' on' : ''}" data-nav="${k}">${esc(n.name)}</button>`).join('');
   return `<div class="set">
     <h3>Open places in</h3><div class="radio">${navs}</div>
+    <h3>Update now key</h3>
+    <p>${store.get('ghkey', '') ? '✅ Key saved. The ⚡ Update now button on the Now tab is ready.' : 'Paste the GitHub key you made, so ⚡ Update now can run a fresh check. It is kept only on this phone.'}</p>
+    <input class="search" id="ghkey" type="password" placeholder="Paste key here (starts github_pat_)" value="${esc(store.get('ghkey', ''))}" autocomplete="off" style="margin:0 0 8px;width:100%">
+    <button class="btn" id="savekey">Save key</button>
     <h3>Drive mode voice</h3><div class="radio">
       <button class="day${store.get('voice', true) ? ' on' : ''}" data-voice="on">Beep and speak</button>
       <button class="day${store.get('voice', true) ? '' : ' on'}" data-voice="off">Beep only</button></div>
@@ -320,6 +361,8 @@ document.addEventListener('click', e => {
   }
   else if (t.dataset.nav) { S.nav = t.dataset.nav; store.set('nav', S.nav); render(); }
   else if (t.dataset.voice) { store.set('voice', t.dataset.voice === 'on'); render(); }
+  else if (t.id === 'updnow') { updateNow(); }
+  else if (t.id === 'savekey') { const v = ($('#ghkey')?.value || '').trim(); store.set('ghkey', v); toast(v ? 'Key saved on this phone.' : 'Key removed.'); render(); }
   else if (t.id === 'drive') { D.on ? driveStop() : driveStart(); }
   else if (t.id === 'near') {
     if (S.here) { S.here = null; render(); return; }
