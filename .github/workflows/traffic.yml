@@ -1,14 +1,9 @@
 name: Traffic check
 on:
   schedule:
-    - cron: '10 5-16 * * 1-5'     # hourly on weekdays (UTC); the script only alerts 05:45-17:00 UK time
+    - cron: '10 5-16 * * 1-5'     # hourly on weekdays (UTC). Alerts are sent from the private traffic-alerts repo.
     - cron: '20 8,13,18 * * 0,6'  # a few refreshes at weekends, no alerts
   workflow_dispatch:
-    inputs:
-      force_alerts:
-        description: 'Send alerts now, ignoring the time of day (for testing)'
-        type: boolean
-        default: false
 permissions:
   contents: write
 concurrency: data
@@ -20,26 +15,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Restore alert memory
-        uses: actions/cache/restore@v4
-        with:
-          path: .state
-          key: state-${{ github.run_id }}
-          restore-keys: state-
-      - name: Check traffic and send alerts
+      - name: Check traffic
         run: node scripts/traffic.mjs
         env:
           TOMTOM_KEY: ${{ secrets.TOMTOM_KEY }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          ROUTE_CONFIG: ${{ secrets.ROUTE_CONFIG }}
-          APP_URL: ${{ vars.APP_URL }}
-          FORCE_ALERTS: ${{ inputs.force_alerts || 'false' }}
-      - name: Save alert memory
-        if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: .state
-          key: state-${{ github.run_id }}
       - name: Save incidents.json
         run: |
           git config user.name "traffic-bot"
