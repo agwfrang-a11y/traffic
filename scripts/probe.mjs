@@ -1,5 +1,5 @@
 const UA = {'User-Agent':'Mozilla/5.0 (traffic-app personal use)'};
-async function get(u){ const r = await fetch(u,{headers:UA}); const t = await r.text(); console.log('\n=====', u, r.status, t.length); return t; }
+async function get(u){ let r; for (let k=0;k<5;k++){ try { r = await fetch(u,{headers:UA, signal:AbortSignal.timeout(30000)}); break; } catch(e){ console.log('retry',u,e.cause?.code||e.message); await new Promise(s=>setTimeout(s,4000)); } } if(!r) return ''; const t = await r.text(); console.log('\n=====', u, r.status, t.length); return t; }
 let h = await get('https://www.gosafe.org/camera-map/');
 const body = h.replace(/<head>[\s\S]*?<\/head>/,'');
 console.log('SCRIPTS:', [...h.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m=>m[1]).join('\n'));
