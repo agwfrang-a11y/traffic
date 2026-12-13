@@ -1,0 +1,7 @@
+{
+  "_note": "Add an area here to cover more places. 'gosafe' lists GoSafe region names; 'bbox' is [south, west, north, east] for traffic incidents.",
+  "areas": [
+    {"id": "cardiff", "name": "Cardiff", "gosafe": ["Cardiff"], "bbox": [51.42, -3.35, 51.57, -3.03]},
+    {"id": "newport", "name": "Newport", "gosafe": ["Newport"], "bbox": [51.52, -3.10, 51.65, -2.84]}
+  ]
+}
