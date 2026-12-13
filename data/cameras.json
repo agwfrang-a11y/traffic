@@ -1,0 +1,1158 @@
+{
+ "updated": "2026-12-13T01:07:36.348Z",
+ "source": "GoSafe camera map",
+ "sourceUrl": "https://www.gosafe.org/camera-map/",
+ "newSinceLast": [],
+ "cameras": [
+  {
+   "id": "gs59798",
+   "name": "Tregwilym Road Nr Jubilee Way, Rogerstone",
+   "lat": 51.585638,
+   "lon": -3.056185,
+   "type": "mobile",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=59798"
+  },
+  {
+   "id": "gs59799",
+   "name": "B4591 Cefn Road, Rogerstone",
+   "lat": 51.595556,
+   "lon": -3.063694,
+   "type": "mobile",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=59799"
+  },
+  {
+   "id": "gs59800",
+   "name": "New Road, Deri",
+   "lat": 51.706029,
+   "lon": -3.260243,
+   "type": "mobile",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=59800"
+  },
+  {
+   "id": "gs1640",
+   "name": "B4487 Newport Road - Maxwell Road",
+   "lat": 51.513042,
+   "lon": -3.125467,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1640"
+  },
+  {
+   "id": "gs1641",
+   "name": "A470/Manor Way/Whitchurch High School",
+   "lat": 51.515073,
+   "lon": -3.213082,
+   "type": "mobile",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1641"
+  },
+  {
+   "id": "gs1642",
+   "name": "B4487/Newport Road, Jct with Claremont Avenue",
+   "lat": 51.510036,
+   "lon": -3.1295,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1642"
+  },
+  {
+   "id": "gs1643",
+   "name": "M4/ J32/A4054/Coryton/nr Quality Hotel EB",
+   "lat": 51.528019,
+   "lon": -3.240773,
+   "type": "redlight",
+   "limit": 40,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1643"
+  },
+  {
+   "id": "gs1644",
+   "name": "M4/ J32/A4054/Coryton/nr Longwood Drive WB",
+   "lat": 51.525274,
+   "lon": -3.242673,
+   "type": "redlight",
+   "limit": 40,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1644"
+  },
+  {
+   "id": "gs1645",
+   "name": "M4/Junctions 33 to 34/Bridge Site",
+   "lat": 51.508215,
+   "lon": -3.33845,
+   "type": "mobile",
+   "limit": 70,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1645"
+  },
+  {
+   "id": "gs1647",
+   "name": "Newport Road/Colchester Avenue",
+   "lat": 51.495279,
+   "lon": -3.143483,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1647"
+  },
+  {
+   "id": "gs1648",
+   "name": "A4161 Newport Road/Rover Way NB",
+   "lat": 51.493636,
+   "lon": -3.145127,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1648"
+  },
+  {
+   "id": "gs1649",
+   "name": "A4161 Newport Road/Rover Way SB",
+   "lat": 51.494141,
+   "lon": -3.144059,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1649"
+  },
+  {
+   "id": "gs1650",
+   "name": "Newport Rd/Rover Way NB",
+   "lat": 51.493636,
+   "lon": -3.145127,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1650"
+  },
+  {
+   "id": "gs1651",
+   "name": "Newport Rd/Rover Way SB",
+   "lat": 51.494141,
+   "lon": -3.144059,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1651"
+  },
+  {
+   "id": "gs1652",
+   "name": "Rhyd Y Penau Road, Cardiff",
+   "lat": 51.521616,
+   "lon": -3.176299,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1652"
+  },
+  {
+   "id": "gs1653",
+   "name": "Pantmawr Rd/nr junction with Caer Wenallt Rd (1)",
+   "lat": 51.529233,
+   "lon": -3.226246,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1653"
+  },
+  {
+   "id": "gs1654",
+   "name": "Pantmawr Rd/nr junction with Caer Wenallt Rd",
+   "lat": 51.529233,
+   "lon": -3.226246,
+   "type": "fixed",
+   "limit": null,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1654"
+  },
+  {
+   "id": "gs1655",
+   "name": "A470 North Road - Rosemount",
+   "lat": 51.489656,
+   "lon": -3.187273,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1655"
+  },
+  {
+   "id": "gs1657",
+   "name": "A470 North Road - College Road",
+   "lat": 51.486426,
+   "lon": -3.183877,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1657"
+  },
+  {
+   "id": "gs1658",
+   "name": "A48 Cowbridge Rd West - Culverhouse Cross",
+   "lat": 51.469654,
+   "lon": -3.263319,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1658"
+  },
+  {
+   "id": "gs1660",
+   "name": "Greenway Road - Llanstephan Road",
+   "lat": 51.507981,
+   "lon": -3.119665,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1660"
+  },
+  {
+   "id": "gs1661",
+   "name": "Rhiwbina Hill",
+   "lat": 51.529601,
+   "lon": -3.222032,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1661"
+  },
+  {
+   "id": "gs1662",
+   "name": "Wellington Street - Wells Street",
+   "lat": 51.479959,
+   "lon": -3.196482,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1662"
+  },
+  {
+   "id": "gs1664",
+   "name": "Newport Road - Rumney Hill",
+   "lat": 51.503046,
+   "lon": -3.138217,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1664"
+  },
+  {
+   "id": "gs1665",
+   "name": "B4487/Newport Rd/nr Castle Crescent junction/WB (1)",
+   "lat": 51.502808,
+   "lon": -3.138614,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1665"
+  },
+  {
+   "id": "gs1666",
+   "name": "Greenway Road - Hendre Road",
+   "lat": 51.520322,
+   "lon": -3.112574,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1666"
+  },
+  {
+   "id": "gs1667",
+   "name": "Circle Way East/Llanedeyrn/Nr Llanedeyrn Drive",
+   "lat": 51.51871,
+   "lon": -3.151031,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1667"
+  },
+  {
+   "id": "gs1668",
+   "name": "Circle Way West - Ael Y Bryn",
+   "lat": 51.510353,
+   "lon": -3.15876,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1668"
+  },
+  {
+   "id": "gs1669",
+   "name": "Circle Way West/Llanedeyrn/Nr Wellwood",
+   "lat": 51.507208,
+   "lon": -3.153954,
+   "type": "fixed",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1669"
+  },
+  {
+   "id": "gs1670",
+   "name": "A48/Eastern Ave/nr off-slip to Heath Hospital WB",
+   "lat": 51.504442,
+   "lon": -3.183407,
+   "type": "fixed",
+   "limit": 40,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1670"
+  },
+  {
+   "id": "gs1671",
+   "name": "Pentwyn Road, Cardiff",
+   "lat": 51.530295,
+   "lon": -3.145196,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1671"
+  },
+  {
+   "id": "gs1674",
+   "name": "A470 North Road Inbound (near St Mark&#x27;s Church)",
+   "lat": 51.500437,
+   "lon": -3.195275,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1674"
+  },
+  {
+   "id": "gs1675",
+   "name": "A48 Cowbridge Rd West - The Briary",
+   "lat": 51.482293,
+   "lon": -3.235052,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1675"
+  },
+  {
+   "id": "gs1676",
+   "name": "A48 Cowbridge Rd West - Treseders",
+   "lat": 51.476952,
+   "lon": -3.245146,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1676"
+  },
+  {
+   "id": "gs1677",
+   "name": "A48 Cowbridge Rd West - The Dusty Forge",
+   "lat": 51.47363,
+   "lon": -3.255653,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1677"
+  },
+  {
+   "id": "gs1678",
+   "name": "B4262/Heol Isaf/Radyr/nr School",
+   "lat": 51.509292,
+   "lon": -3.249818,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1678"
+  },
+  {
+   "id": "gs1679",
+   "name": "A470/North Rd/Colum Rd junction",
+   "lat": 51.492752,
+   "lon": -3.188808,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1679"
+  },
+  {
+   "id": "gs1680",
+   "name": "Colum Rd/Corbett Rd",
+   "lat": 51.489562,
+   "lon": -3.182373,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1680"
+  },
+  {
+   "id": "gs1681",
+   "name": "A4119/Clare Rd/Penarth Rd junction",
+   "lat": 51.470038,
+   "lon": -3.186116,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1681"
+  },
+  {
+   "id": "gs1682",
+   "name": "A4160/Adam St/ Fitzalan Place - Windsor Rd junction (2)",
+   "lat": 51.480851,
+   "lon": -3.165918,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1682"
+  },
+  {
+   "id": "gs1683",
+   "name": "A4160/Adam St/ Fitzalan Place - Windsor Rd junction (1)",
+   "lat": 51.48062,
+   "lon": -3.166589,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1683"
+  },
+  {
+   "id": "gs1684",
+   "name": "Fitzalan Place - Adam Street",
+   "lat": 51.48144,
+   "lon": -3.166452,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1684"
+  },
+  {
+   "id": "gs1685",
+   "name": "B4487/Newport Rd/Mount Pleasant Ave",
+   "lat": 51.519395,
+   "lon": -3.116486,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1685"
+  },
+  {
+   "id": "gs1686",
+   "name": "A4234/Central Link/Adam St",
+   "lat": 51.479389,
+   "lon": -3.167364,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1686"
+  },
+  {
+   "id": "gs1688",
+   "name": "A416/Cowbridge Rd East/Cathedral Rd",
+   "lat": 51.481461,
+   "lon": -3.1885,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1688"
+  },
+  {
+   "id": "gs1689",
+   "name": "A470/North Rd/Crown Way",
+   "lat": 51.497571,
+   "lon": -3.19242,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1689"
+  },
+  {
+   "id": "gs1692",
+   "name": "A48/Cowbridge Rd West/Caerau Lane",
+   "lat": 51.476335,
+   "lon": -3.247361,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1692"
+  },
+  {
+   "id": "gs1693",
+   "name": "A48/Western Ave/Cardiff Rd (2)",
+   "lat": 51.492471,
+   "lon": -3.21532,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1693"
+  },
+  {
+   "id": "gs1694",
+   "name": "A48/Western Ave/Cardiff Rd (1)",
+   "lat": 51.492265,
+   "lon": -3.216092,
+   "type": "redlight",
+   "limit": null,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1694"
+  },
+  {
+   "id": "gs1695",
+   "name": "A48/Western Ave/Cardiff Rd",
+   "lat": 51.492724,
+   "lon": -3.215139,
+   "type": "redlight",
+   "limit": 40,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1695"
+  },
+  {
+   "id": "gs1696",
+   "name": "A470/North Rd/Boulevard de Nantes",
+   "lat": 51.483945,
+   "lon": -3.180284,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1696"
+  },
+  {
+   "id": "gs1697",
+   "name": "A470/Northern Ave/Pantmawr Rd (1)",
+   "lat": 51.523919,
+   "lon": -3.229692,
+   "type": "redlight",
+   "limit": 40,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1697"
+  },
+  {
+   "id": "gs1698",
+   "name": "Pantmawr Road, Cardiff",
+   "lat": 51.524373,
+   "lon": -3.23005,
+   "type": "redlight",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1698"
+  },
+  {
+   "id": "gs1701",
+   "name": "A48/Llanedeyrn/Cardiff",
+   "lat": 51.514669,
+   "lon": -3.14319,
+   "type": "mobile",
+   "limit": 50,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1701"
+  },
+  {
+   "id": "gs1702",
+   "name": "Merthyr Road/Cardiff",
+   "lat": 51.509124,
+   "lon": -3.203082,
+   "type": "mobile",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1702"
+  },
+  {
+   "id": "gs1706",
+   "name": "Ty Draw Road/Roath",
+   "lat": 51.500617,
+   "lon": -3.170298,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1706"
+  },
+  {
+   "id": "gs1707",
+   "name": "Cypress Drive/St Mellons",
+   "lat": 51.525189,
+   "lon": -3.087481,
+   "type": "mobile",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=1707"
+  },
+  {
+   "id": "gs19906",
+   "name": "Manor Way - Caegwyn Road",
+   "lat": 51.51373,
+   "lon": -3.20926,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=19906"
+  },
+  {
+   "id": "gs19907",
+   "name": "A470 Northern Avenue, Cardiff",
+   "lat": 51.52194,
+   "lon": -3.22601,
+   "type": "fixed",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=19907"
+  },
+  {
+   "id": "gs19909",
+   "name": "Newport Road - Claremont Avenue",
+   "lat": 51.51018,
+   "lon": -3.12925,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=19909"
+  },
+  {
+   "id": "gs19910",
+   "name": "Western Avenue, Cardiff",
+   "lat": 51.49941,
+   "lon": -3.20764,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=19910"
+  },
+  {
+   "id": "gs23099",
+   "name": "B4262 Heol Isaf, Radyr (Scout Hall)",
+   "lat": 51.519365,
+   "lon": -3.2563488,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23099"
+  },
+  {
+   "id": "gs23100",
+   "name": "Pencisely Road, Cardiff",
+   "lat": 51.489284,
+   "lon": -3.2165456,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23100"
+  },
+  {
+   "id": "gs23101",
+   "name": "Lansdowne Road, Cardiff",
+   "lat": 51.481522,
+   "lon": -3.2149853,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23101"
+  },
+  {
+   "id": "gs23102",
+   "name": "Romilly Road, Canton",
+   "lat": 51.485165,
+   "lon": -3.2096957,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23102"
+  },
+  {
+   "id": "gs23105",
+   "name": "Llandaf Road, Cardiff",
+   "lat": 51.486712,
+   "lon": -3.2061216,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23105"
+  },
+  {
+   "id": "gs23106",
+   "name": "Lake Road East, Roath",
+   "lat": 51.509298,
+   "lon": -3.1735035,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23106"
+  },
+  {
+   "id": "gs23107",
+   "name": "Thornhill Road, Cardiff",
+   "lat": 51.530118,
+   "lon": -3.203333,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23107"
+  },
+  {
+   "id": "gs23108",
+   "name": "Pantbach Road, Cardiff",
+   "lat": 51.515973,
+   "lon": -3.2068657,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23108"
+  },
+  {
+   "id": "gs23109",
+   "name": "Merthyr Road/The Philog, Cardiff",
+   "lat": 51.509794,
+   "lon": -3.2113856,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23109"
+  },
+  {
+   "id": "gs23110",
+   "name": "Heathwood Road, Cardiff",
+   "lat": 51.515918,
+   "lon": -3.1885035,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23110"
+  },
+  {
+   "id": "gs23111",
+   "name": "Heath Park Avenue, Cardiff",
+   "lat": 51.514574,
+   "lon": -3.1826319,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23111"
+  },
+  {
+   "id": "gs23112",
+   "name": "Lake Road West, Roath",
+   "lat": 51.510526,
+   "lon": -3.1766045,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=23112"
+  },
+  {
+   "id": "gs26682",
+   "name": "A48 Newport Rd, Nr Cardiff Garden Centre, Cardiff",
+   "lat": 51.533007,
+   "lon": -3.096592,
+   "type": "mobile",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=26682"
+  },
+  {
+   "id": "gs26683",
+   "name": "A470 Northern Ave, Manor Way, Cardiff",
+   "lat": 51.515304,
+   "lon": -3.2133189,
+   "type": "mobile",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=26683"
+  },
+  {
+   "id": "gs27504",
+   "name": "Wentloog Ave, Cardiff",
+   "lat": 51.499656,
+   "lon": -3.122357,
+   "type": "mobile",
+   "limit": 30,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=27504"
+  },
+  {
+   "id": "gs27506",
+   "name": "Heol y Pentre, Pentyrch",
+   "lat": 51.530331,
+   "lon": -3.2963682,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=27506"
+  },
+  {
+   "id": "gs30194",
+   "name": "Cowbridge Road, Talbot Green SB",
+   "lat": 51.530429,
+   "lon": -3.3912979,
+   "type": "average",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=30194"
+  },
+  {
+   "id": "gs30195",
+   "name": "Cowbridge Road, Talbot Green, NB",
+   "lat": 51.526959,
+   "lon": -3.3894351,
+   "type": "average",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=30195"
+  },
+  {
+   "id": "gs40640",
+   "name": "Newport Rd, Old St Mellons",
+   "lat": 51.524926,
+   "lon": -3.112643,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=40640"
+  },
+  {
+   "id": "gs47429",
+   "name": "Ashbourn Way, Llanishen",
+   "lat": 51.524275,
+   "lon": -3.196995,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=47429"
+  },
+  {
+   "id": "gs57617",
+   "name": "Cyncoed Road, Cardiff",
+   "lat": 51.506913,
+   "lon": -3.16439,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=57617"
+  },
+  {
+   "id": "gs57619",
+   "name": "Danycoed Road, Cardiff",
+   "lat": 51.520955,
+   "lon": -3.165995,
+   "type": "mobile",
+   "limit": 20,
+   "area": "cardiff",
+   "url": "https://www.gosafe.org/camera-details?id=57619"
+  },
+  {
+   "id": "gs1597",
+   "name": "M4 Jnc 23a to Jnc 28/Gwent",
+   "lat": 51.600097,
+   "lon": -2.969692,
+   "type": "average",
+   "limit": 70,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1597"
+  },
+  {
+   "id": "gs1598",
+   "name": "A4042/Kingsway/Leisure Centre to Sainsbury On Slip",
+   "lat": 51.590662,
+   "lon": -2.995835,
+   "type": "fixed",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1598"
+  },
+  {
+   "id": "gs1599",
+   "name": "A48/Chepstow Rd/Near Magor Rd Langstone",
+   "lat": 51.609522,
+   "lon": -2.891217,
+   "type": "fixed",
+   "limit": 40,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1599"
+  },
+  {
+   "id": "gs1600",
+   "name": "A4051 Malpas Road, Junction with Llanover Close",
+   "lat": 51.605757,
+   "lon": -3.008642,
+   "type": "speedongreen",
+   "limit": 40,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1600"
+  },
+  {
+   "id": "gs1601",
+   "name": "A4051 Malpas Road, Junction with Bettws Lane",
+   "lat": 51.605216,
+   "lon": -3.008774,
+   "type": "speedongreen",
+   "limit": 40,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1601"
+  },
+  {
+   "id": "gs1602",
+   "name": "A4051/Bettws Lane/jct with Malpas Rd",
+   "lat": 51.605519,
+   "lon": -3.009128,
+   "type": "speedongreen",
+   "limit": 40,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1602"
+  },
+  {
+   "id": "gs1604",
+   "name": "B4237/George St Bridge/jct with Corporation Rd",
+   "lat": 51.58638,
+   "lon": -2.981077,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1604"
+  },
+  {
+   "id": "gs1605",
+   "name": "A467 Nr Tregwilym Road",
+   "lat": 51.580846,
+   "lon": -3.043016,
+   "type": "mobile",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1605"
+  },
+  {
+   "id": "gs1610",
+   "name": "Allt-yr-yn Ave, Newport",
+   "lat": 51.59054,
+   "lon": -3.014194,
+   "type": "mobile",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1610"
+  },
+  {
+   "id": "gs1611",
+   "name": "A468 Rhiwderin, Newport",
+   "lat": 51.579202,
+   "lon": -3.065867,
+   "type": "mobile",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1611"
+  },
+  {
+   "id": "gs1612",
+   "name": "B4245 Magor Rd, Langstone",
+   "lat": 51.604938,
+   "lon": -2.887416,
+   "type": "mobile",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1612"
+  },
+  {
+   "id": "gs1614",
+   "name": "A48/Berryhill/Newport",
+   "lat": 51.552131,
+   "lon": -3.058657,
+   "type": "mobile",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1614"
+  },
+  {
+   "id": "gs1624",
+   "name": "B4596 Caerleon Rd (East of Beaufort Rd)",
+   "lat": 51.603115,
+   "lon": -2.965742,
+   "type": "mobile",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1624"
+  },
+  {
+   "id": "gs1636",
+   "name": "A48 Castleton",
+   "lat": 51.547489,
+   "lon": -3.076678,
+   "type": "mobile",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=1636"
+  },
+  {
+   "id": "gs19486",
+   "name": "A48 SDR EB",
+   "lat": 51.57688,
+   "lon": -2.96918,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=19486"
+  },
+  {
+   "id": "gs19905",
+   "name": "A48 SDR WB",
+   "lat": 51.57632,
+   "lon": -2.97816,
+   "type": "speedongreen",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=19905"
+  },
+  {
+   "id": "gs23204",
+   "name": "High Street, Caerleon",
+   "lat": 51.610668,
+   "lon": -2.9568909,
+   "type": "mobile",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=23204"
+  },
+  {
+   "id": "gs27697",
+   "name": "A4810 Queensway (50mph) Dual Carriageway",
+   "lat": 51.571337,
+   "lon": -2.8956499,
+   "type": "mobile",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=27697"
+  },
+  {
+   "id": "gs27698",
+   "name": "A4810 Queensway nr Llandevenny (50mph)",
+   "lat": 51.57635,
+   "lon": -2.847781,
+   "type": "mobile",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=27698"
+  },
+  {
+   "id": "gs27699",
+   "name": "A4810 Queensway at Llanwern Plant Junction (40mph)",
+   "lat": 51.57222,
+   "lon": -2.9209043,
+   "type": "mobile",
+   "limit": 40,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=27699"
+  },
+  {
+   "id": "gs40660",
+   "name": "Lower Machen, Newport E/B",
+   "lat": 51.584991,
+   "lon": -3.1176,
+   "type": "fixed",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=40660"
+  },
+  {
+   "id": "gs41028",
+   "name": "Lower Machen, Newport W/B",
+   "lat": 51.583778,
+   "lon": -3.105664,
+   "type": "fixed",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=41028"
+  },
+  {
+   "id": "gs57065",
+   "name": "B4245 Magor Road, Llanmartin",
+   "lat": 51.601943,
+   "lon": -2.880187,
+   "type": "mobile",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57065"
+  },
+  {
+   "id": "gs57066",
+   "name": "Bishton Road, Bishton",
+   "lat": 51.58111,
+   "lon": -2.882306,
+   "type": "mobile",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57066"
+  },
+  {
+   "id": "gs57069",
+   "name": "Goldcliff Road, Goldcliff, Newport",
+   "lat": 51.542435,
+   "lon": -2.920937,
+   "type": "mobile",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57069"
+  },
+  {
+   "id": "gs57071",
+   "name": "Duffryn Drive, Newport",
+   "lat": 51.564833,
+   "lon": -3.0209993,
+   "type": "mobile",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57071"
+  },
+  {
+   "id": "gs57072",
+   "name": "A48 SDR Pont Ebbw Roundabout (E/B &amp; W/B)",
+   "lat": 51.567884,
+   "lon": -3.0212635,
+   "type": "mobile",
+   "limit": 30,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57072"
+  },
+  {
+   "id": "gs57073",
+   "name": "A467 Risca Bypass, Northbound",
+   "lat": 51.591432,
+   "lon": -3.063867,
+   "type": "mobile",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57073"
+  },
+  {
+   "id": "gs57074",
+   "name": "A467 Risca Bypass, Southbound",
+   "lat": 51.592241,
+   "lon": -3.066124,
+   "type": "mobile",
+   "limit": 50,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57074"
+  },
+  {
+   "id": "gs57150",
+   "name": "Wharf Road, Junction with Corporation Road",
+   "lat": 51.586635,
+   "lon": -2.980838,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57150"
+  },
+  {
+   "id": "gs57151",
+   "name": "Wharf Rd Jct Chepstow Rd - Newport",
+   "lat": 51.589276,
+   "lon": -2.978016,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57151"
+  },
+  {
+   "id": "gs57152",
+   "name": "Chepstow Rd Jct Wharf Rd - Newport",
+   "lat": 51.589492,
+   "lon": -2.976584,
+   "type": "speedongreen",
+   "limit": 20,
+   "area": "newport",
+   "url": "https://www.gosafe.org/camera-details?id=57152"
+  }
+ ]
+}
