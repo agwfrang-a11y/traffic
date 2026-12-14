@@ -1,6 +1,6 @@
 // Refreshes data/cameras.json from GoSafe's camera map (fixed, average, red-light and mobile van sites).
 // The page embeds its markers as a JavaScript array of quoted strings; we read it as text and never run it.
-import { fetchText, loadAreas, writeJson, readJson } from './lib.mjs';
+import { fetchText, loadAreas, writeJson, readJson, decode } from './lib.mjs';
 
 const SRC = 'https://www.gosafe.org/camera-map/';
 const TYPES = { 'Mobile': 'mobile', 'Fixed': 'fixed', 'Average': 'average', 'Red-light': 'redlight', 'Speed on Green': 'speedongreen' };
@@ -9,14 +9,19 @@ const areas = await loadAreas();
 function parse(html) {
   const block = html.match(/var pois = (\[[\s\S]*?\]);\s*\n/);
   if (!block) return [];
-  const rows = [...block[1].matchAll(/\[([^\[\]]*)\]/g)]
-    .map(r => [...r[1].matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(x => x[1].replace(/\\(.)/g, '$1')));
+  // Since 14 Dec 2026 the list is valid JSON (double quotes). Older pages used single-quoted strings.
+  let rows;
+  try { rows = JSON.parse(block[1]); } catch {
+    rows = [...block[1].matchAll(/\[([^\[\]]*)\]/g)]
+      .map(r => [...r[1].matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(x => x[1].replace(/\\(.)/g, '$1')));
+  }
+  if (!Array.isArray(rows)) return [];
   const cams = [];
   for (const [name, lat, lon, type, , , region, id, limit] of rows) {
     const area = areas.find(a => a.gosafe.includes(region));
     const la = +lat, lo = +lon;
     if (!area || !isFinite(la) || !isFinite(lo) || !TYPES[type]) continue;
-    cams.push({ id: `gs${id}`, name: name.trim(), lat: la, lon: lo, type: TYPES[type], limit: +limit || null, area: area.id,
+    cams.push({ id: `gs${id}`, name: decode(String(name)), lat: la, lon: lo, type: TYPES[type], limit: +limit || null, area: area.id,
       url: `https://www.gosafe.org/camera-details?id=${encodeURIComponent(id)}` });
   }
   return cams;
