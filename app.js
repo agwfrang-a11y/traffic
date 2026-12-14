@@ -317,6 +317,7 @@ function renderSettings(){
     <p>${store.get('ghkey', '') ? '✅ Key saved. The ⚡ Update now button on the Now tab is ready.' : 'Paste the GitHub key you made, so ⚡ Update now can run a fresh check. It is kept only on this phone.'}</p>
     <input class="search" id="ghkey" type="password" placeholder="Paste key here (starts github_pat_)" value="${esc(store.get('ghkey', ''))}" autocomplete="off" style="margin:0 0 8px;width:100%">
     <button class="btn" id="savekey">Save key</button>
+    ${store.get('ghkey', '') ? '<button class="btn ghost" id="clearkey" style="margin-left:8px">Remove key</button>' : ''}
     <h3>Drive mode voice</h3><div class="radio">
       <button class="day${store.get('voice', true) ? ' on' : ''}" data-voice="on">Beep and speak</button>
       <button class="day${store.get('voice', true) ? '' : ' on'}" data-voice="off">Beep only</button></div>
@@ -363,6 +364,7 @@ document.addEventListener('click', e => {
   else if (t.dataset.voice) { store.set('voice', t.dataset.voice === 'on'); render(); }
   else if (t.id === 'updnow') { updateNow(); }
   else if (t.id === 'savekey') { const v = ($('#ghkey')?.value || '').trim(); store.set('ghkey', v); toast(v ? 'Key saved on this phone.' : 'Key removed.'); render(); }
+  else if (t.id === 'clearkey') { store.set('ghkey', ''); toast('Old key removed. Paste the new one and tap Save key.'); render(); }
   else if (t.id === 'drive') { D.on ? driveStop() : driveStart(); }
   else if (t.id === 'near') {
     if (S.here) { S.here = null; render(); return; }
@@ -371,6 +373,7 @@ document.addEventListener('click', e => {
       () => { t.textContent = '📍 Location not allowed'; }, {enableHighAccuracy:false, timeout:10000, maximumAge:120000});
   }
 });
+document.addEventListener('focusin', e => { if (e.target.id === 'ghkey') setTimeout(() => e.target.select(), 0); });
 document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; rerenderList(); } });
 $('#refresh').addEventListener('click', async () => {
   const b = $('#refresh'); b.classList.add('spin'); await load(true); b.classList.remove('spin'); render();
