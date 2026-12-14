@@ -6,21 +6,39 @@ const SRC = 'https://www.gosafe.org/camera-map/';
 const TYPES = { 'Mobile': 'mobile', 'Fixed': 'fixed', 'Average': 'average', 'Red-light': 'redlight', 'Speed on Green': 'speedongreen' };
 
 const areas = await loadAreas();
-const html = await fetchText(SRC);
-const block = html.match(/var pois = (\[[\s\S]*?\]);\s*\n/);
-if (!block) throw new Error('GoSafe page layout changed: camera list not found');
-const rows = [...block[1].matchAll(/\[([^\[\]]*)\]/g)]
-  .map(r => [...r[1].matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(x => x[1].replace(/\\(.)/g, '$1')));
-
-const cams = [];
-for (const [name, lat, lon, type, , , region, id, limit] of rows) {
-  const area = areas.find(a => a.gosafe.includes(region));
-  const la = +lat, lo = +lon;
-  if (!area || !isFinite(la) || !isFinite(lo) || !TYPES[type]) continue;
-  cams.push({ id: `gs${id}`, name: name.trim(), lat: la, lon: lo, type: TYPES[type], limit: +limit || null, area: area.id,
-    url: `https://www.gosafe.org/camera-details?id=${encodeURIComponent(id)}` });
+function parse(html) {
+  const block = html.match(/var pois = (\[[\s\S]*?\]);\s*\n/);
+  if (!block) return [];
+  const rows = [...block[1].matchAll(/\[([^\[\]]*)\]/g)]
+    .map(r => [...r[1].matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(x => x[1].replace(/\\(.)/g, '$1')));
+  const cams = [];
+  for (const [name, lat, lon, type, , , region, id, limit] of rows) {
+    const area = areas.find(a => a.gosafe.includes(region));
+    const la = +lat, lo = +lon;
+    if (!area || !isFinite(la) || !isFinite(lo) || !TYPES[type]) continue;
+    cams.push({ id: `gs${id}`, name: name.trim(), lat: la, lon: lo, type: TYPES[type], limit: +limit || null, area: area.id,
+      url: `https://www.gosafe.org/camera-details?id=${encodeURIComponent(id)}` });
+  }
+  return cams;
 }
-if (cams.length < 20) throw new Error(`Only ${cams.length} cameras found; not overwriting`);
+
+// GoSafe sometimes serves the page with an empty camera list for a few minutes. Try a few times before giving up,
+// and never replace good data with an empty list.
+let cams = [], why = '';
+for (let attempt = 1; attempt <= 4; attempt++) {
+  try {
+    const html = await fetchText(SRC + '?t=' + Date.now());
+    cams = parse(html);
+    why = `page ${html.length} bytes, camera list ${/var pois = /.test(html) ? 'present' : 'missing'}, ${cams.length} cameras in our areas`;
+  } catch (e) { why = e.message; }
+  if (cams.length >= 20) break;
+  console.log(`Attempt ${attempt}: ${why}`);
+  if (attempt < 4) await new Promise(r => setTimeout(r, 60000));
+}
+if (cams.length < 20) {
+  console.log(`::warning::GoSafe camera list unavailable (${why}). Keeping the previous camera data.`);
+  process.exit(0);
+}
 
 const old = await readJson('data/cameras.json', { cameras: [] });
 const oldIds = new Set(old.cameras.map(c => c.id));

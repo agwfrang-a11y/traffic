@@ -82,8 +82,8 @@ function areaChips(){
 const mins = iso => (Date.now() - new Date(iso)) / 60000;
 function freshness(){
   if (!S.inc || !S.cams) return '';
-  const stale = mins(S.inc.updated) > 90;
-  return `<p class="fresh${stale ? ' stale' : ''}">Traffic checked <b>${esc(ago(S.inc.updated))}</b> · Cameras <b>${esc(ago(S.cams.updated))}</b>${stale ? '<br>Traffic data is over 90 minutes old. Tap ⟳ to get the newest.' : ''}</p>`;
+  const stale = mins(S.inc.updated) > 90, camStale = mins(S.cams.updated) > 24 * 60;
+  return `<p class="fresh${stale || camStale ? ' stale' : ''}">Traffic checked <b>${esc(ago(S.inc.updated))}</b> · Cameras <b>${esc(ago(S.cams.updated))}</b>${stale ? '<br>Traffic data is over 90 minutes old. Tap ⚡ Update now to get the newest.' : ''}${camStale ? '<br>GoSafe hasn\'t answered for over a day, so these are the last cameras we got.' : ''}</p>`;
 }
 function toast(msg){
   let t = $('#toast'); if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
