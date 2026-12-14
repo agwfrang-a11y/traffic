@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:38:53.829Z",
+ "updated": "2026-12-14T07:57:36.864Z",
  "source": "GoSafe camera map",
  "sourceUrl": "https://www.gosafe.org/camera-map/",
  "newSinceLast": [],
@@ -316,7 +316,7 @@
   },
   {
    "id": "gs1674",
-   "name": "A470 North Road Inbound (near St Mark&#x27;s Church)",
+   "name": "A470 North Road Inbound (near St Mark's Church)",
    "lat": 51.500437,
    "lon": -3.195275,
    "type": "fixed",
@@ -1096,7 +1096,7 @@
   },
   {
    "id": "gs57072",
-   "name": "A48 SDR Pont Ebbw Roundabout (E/B &amp; W/B)",
+   "name": "A48 SDR Pont Ebbw Roundabout (E/B & W/B)",
    "lat": 51.567884,
    "lon": -3.0212635,
    "type": "mobile",
