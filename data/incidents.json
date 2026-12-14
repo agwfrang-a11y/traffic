@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:01:02.259Z",
+ "updated": "2026-12-14T20:30:55.205Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -18,7 +18,7 @@
    "severity": 3,
    "start": "2026-12-14T20:00:00.000Z",
    "end": "2026-12-17T06:00:00.000Z",
-   "updated": "2026-12-12T07:56:17.000Z",
+   "updated": "2026-12-14T20:00:00.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596593",
    "active": true
   },
@@ -35,7 +35,7 @@
    "severity": 3,
    "start": "2026-12-14T20:00:00.000Z",
    "end": "2026-12-17T06:00:00.000Z",
-   "updated": "2026-12-12T07:10:22.000Z",
+   "updated": "2026-12-14T20:00:00.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596592",
    "active": true
   },
