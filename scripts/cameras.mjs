@@ -30,7 +30,8 @@ function parse(html) {
 // GoSafe sometimes serves the page with an empty camera list for a few minutes. Try a few times before giving up,
 // and never replace good data with an empty list.
 let cams = [], why = '';
-for (let attempt = 1; attempt <= 4; attempt++) {
+const tries = +process.env.CAMERA_TRIES || 4;
+for (let attempt = 1; attempt <= tries; attempt++) {
   try {
     const html = await fetchText(SRC + '?t=' + Date.now());
     cams = parse(html);
@@ -38,7 +39,7 @@ for (let attempt = 1; attempt <= 4; attempt++) {
   } catch (e) { why = e.message; }
   if (cams.length >= 20) break;
   console.log(`Attempt ${attempt}: ${why}`);
-  if (attempt < 4) await new Promise(r => setTimeout(r, 60000));
+  if (attempt < tries) await new Promise(r => setTimeout(r, 60000));
 }
 if (cams.length < 20) {
   console.log(`::warning::GoSafe camera list unavailable (${why}). Keeping the previous camera data.`);
