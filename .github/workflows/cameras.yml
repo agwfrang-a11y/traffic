@@ -1,7 +1,7 @@
 name: Camera refresh
 on:
   schedule:
-    - cron: '0 5,9,13,17,21 * * *'   # five times a day (UTC)
+    - cron: '13 5,9,13,17,21 * * *'   # five times a day (UTC), at a quiet minute
   workflow_dispatch:
 permissions:
   contents: write

@@ -1,7 +1,7 @@
 name: Traffic check
 on:
   schedule:
-    - cron: '*/30 5-22 * * *'     # every 30 minutes, 5am-10pm UTC, every day. Alerts are sent from the private traffic-alerts repo.
+    - cron: '7,22,37,52 5-21 * * *'   # every 15 minutes, 5am-10pm UTC, at quiet minutes because GitHub skips busy ones. Alerts are sent from the private traffic-alerts repo.
   workflow_dispatch:
 permissions:
   contents: write
