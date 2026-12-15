@@ -1,10 +1,27 @@
 {
- "updated": "2026-12-15T16:31:06.009Z",
+ "updated": "2026-12-15T17:01:13.154Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
+  {
+   "id": "tw-RNMDA_2026134249",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A4232",
+   "title": "Southbound, M4 J33 Capel Llanilltern to A48 Interchange",
+   "detail": "Congestion",
+   "lat": 51.489201,
+   "lon": -3.28856,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-15T16:35:00.000Z",
+   "end": null,
+   "updated": "2026-12-15T16:35:48.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596672",
+   "active": true
+  },
   {
    "id": "tw-RNMDA_2026134245",
    "src": "Traffic Wales",
@@ -20,23 +37,6 @@
    "end": null,
    "updated": "2026-12-15T16:15:30.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596669",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134247",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Eastbound, J32 Coryton",
-   "detail": "offslip · Congestion · Delays possible",
-   "lat": 51.526028,
-   "lon": -3.245489,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-15T16:17:00.000Z",
-   "end": null,
-   "updated": "2026-12-15T16:17:04.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596670",
    "active": true
   },
   {
