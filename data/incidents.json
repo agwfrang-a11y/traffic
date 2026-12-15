@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:01:04.043Z",
+ "updated": "2026-12-15T07:30:54.037Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -20,6 +20,40 @@
    "end": null,
    "updated": "2026-12-15T06:34:56.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596648",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134230",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "M4",
+   "title": "Eastbound, J24 Coldra to J23A Magor",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.597923,
+   "lon": -2.878584,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-15T07:16:00.000Z",
+   "end": null,
+   "updated": "2026-12-15T07:16:07.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596650",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134229",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A470",
+   "title": "Southbound, Nantgarw to Coryton",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.542923,
+   "lon": -3.262203,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-15T07:09:00.000Z",
+   "end": null,
+   "updated": "2026-12-15T07:09:55.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596649",
    "active": true
   },
   {
