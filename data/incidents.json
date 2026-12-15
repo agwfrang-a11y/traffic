@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:30:55.017Z",
+ "updated": "2026-12-15T19:01:17.709Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -37,40 +37,6 @@
    "end": null,
    "updated": "2026-12-15T16:08:32.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596668",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134245",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "A470",
-   "title": "Now clear, Northbound",
-   "detail": "Coryton to Upper Boat",
-   "lat": 51.550678,
-   "lon": -3.269168,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-15T18:21:00.000Z",
-   "end": null,
-   "updated": "2026-12-15T18:21:01.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596669",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134243",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "M4",
-   "title": "Now clear, Westbound",
-   "detail": "Prince of Wales Bridge to J26 Malpas",
-   "lat": 51.591202,
-   "lon": -2.852181,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-15T18:21:00.000Z",
-   "end": null,
-   "updated": "2026-12-15T18:21:43.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596667",
    "active": true
   },
   {
