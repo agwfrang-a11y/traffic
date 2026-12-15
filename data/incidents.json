@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:30:54.037Z",
+ "updated": "2026-12-15T07:47:54.309Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -20,6 +20,40 @@
    "end": null,
    "updated": "2026-12-15T06:34:56.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596648",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134232",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "M4",
+   "title": "Eastbound, J34 Miskin to J33 Capel Llanilltern",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.50808,
+   "lon": -3.336716,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-15T07:42:00.000Z",
+   "end": null,
+   "updated": "2026-12-15T07:42:04.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596652",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134231",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A4232",
+   "title": "Northbound, A48 Interchange to M4 J33 Capel Llanilltern",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.489201,
+   "lon": -3.28856,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-15T07:32:00.000Z",
+   "end": null,
+   "updated": "2026-12-15T07:32:32.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596651",
    "active": true
   },
   {
