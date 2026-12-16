@@ -1,10 +1,27 @@
 {
- "updated": "2026-12-16T07:30:54.934Z",
+ "updated": "2026-12-16T08:01:09.985Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
+  {
+   "id": "tw-RNMDA_2026134261",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "M4",
+   "title": "Westbound, J23A Magor to J27 High Cross",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.596085,
+   "lon": -2.946101,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-16T07:51:00.000Z",
+   "end": null,
+   "updated": "2026-12-16T07:51:13.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596685",
+   "active": true
+  },
   {
    "id": "tw-RNMDA_2026134259",
    "src": "Traffic Wales",
@@ -37,6 +54,23 @@
    "end": null,
    "updated": "2026-12-16T07:05:06.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596682",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134260",
+   "src": "Traffic Wales",
+   "kind": "hazard",
+   "road": "M4",
+   "title": "Westbound, J27 High Cross",
+   "detail": "Incident · inside lane · Closed · Broken down vehicle",
+   "lat": 51.581367,
+   "lon": -3.035338,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-16T07:38:00.000Z",
+   "end": null,
+   "updated": "2026-12-16T07:38:32.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596684",
    "active": true
   },
   {
