@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:30:57.168Z",
+ "updated": "2026-12-16T10:01:12.641Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -54,23 +54,6 @@
    "end": null,
    "updated": "2026-12-16T07:05:06.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596682",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134260",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "M4",
-   "title": "Now clear, Westbound",
-   "detail": "J27 High Cross",
-   "lat": 51.581367,
-   "lon": -3.035338,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-16T09:15:00.000Z",
-   "end": null,
-   "updated": "2026-12-16T09:15:05.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596687",
    "active": true
   },
   {
