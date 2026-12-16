@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:01:16.137Z",
+ "updated": "2026-12-16T09:30:57.168Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -40,23 +40,6 @@
    "active": true
   },
   {
-   "id": "tw-RNMDA_2026134259",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "A4232",
-   "title": "Northbound, A48 Interchange to M4 J33 Capel Llanilltern",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.489201,
-   "lon": -3.28856,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-16T07:24:00.000Z",
-   "end": null,
-   "updated": "2026-12-16T07:24:05.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596683",
-   "active": true
-  },
-  {
    "id": "tw-RNMDA_2026134258",
    "src": "Traffic Wales",
    "kind": "congestion",
@@ -71,6 +54,23 @@
    "end": null,
    "updated": "2026-12-16T07:05:06.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596682",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134260",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "M4",
+   "title": "Now clear, Westbound",
+   "detail": "J27 High Cross",
+   "lat": 51.581367,
+   "lon": -3.035338,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-16T09:15:00.000Z",
+   "end": null,
+   "updated": "2026-12-16T09:15:05.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596687",
    "active": true
   },
   {
