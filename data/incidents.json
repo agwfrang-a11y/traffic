@@ -1,10 +1,44 @@
 {
- "updated": "2026-12-16T07:01:05.463Z",
+ "updated": "2026-12-16T07:30:54.934Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
+  {
+   "id": "tw-RNMDA_2026134259",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A4232",
+   "title": "Northbound, A48 Interchange to M4 J33 Capel Llanilltern",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.489201,
+   "lon": -3.28856,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-16T07:24:00.000Z",
+   "end": null,
+   "updated": "2026-12-16T07:24:05.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596683",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134258",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A470",
+   "title": "Southbound, Nantgarw to Coryton",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.542923,
+   "lon": -3.262203,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-16T07:05:00.000Z",
+   "end": null,
+   "updated": "2026-12-16T07:05:06.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596682",
+   "active": true
+  },
   {
    "id": "tw-RNMDA_2026134176",
    "src": "Traffic Wales",
