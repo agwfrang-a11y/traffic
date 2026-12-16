@@ -1,27 +1,10 @@
 {
- "updated": "2026-12-16T19:01:07.571Z",
+ "updated": "2026-12-16T19:30:52.438Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
-  {
-   "id": "tw-RNMDA_2026134286",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Eastbound, J24 Coldra",
-   "detail": "Congestion · offslip · Delays possible",
-   "lat": 51.601486,
-   "lon": -2.920105,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-16T18:12:00.000Z",
-   "end": null,
-   "updated": "2026-12-16T18:12:47.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596710",
-   "active": true
-  },
   {
    "id": "tw-RNMDA_2026134176",
    "src": "Traffic Wales",
