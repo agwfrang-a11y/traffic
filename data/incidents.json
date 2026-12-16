@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:30:58.755Z",
+ "updated": "2026-12-16T18:01:16.391Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -23,40 +23,6 @@
    "active": true
   },
   {
-   "id": "tw-RNMDA_2026134276",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "A470",
-   "title": "Northbound, Coryton to Upper Boat",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.550678,
-   "lon": -3.269168,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-16T16:35:00.000Z",
-   "end": null,
-   "updated": "2026-12-16T16:35:25.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596702",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134275",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Eastbound, J32 Coryton",
-   "detail": "offslip · Congestion · Delays possible",
-   "lat": 51.526028,
-   "lon": -3.245489,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-16T16:33:00.000Z",
-   "end": null,
-   "updated": "2026-12-16T16:33:25.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596701",
-   "active": true
-  },
-  {
    "id": "tw-RNMDA_2026134273",
    "src": "Traffic Wales",
    "kind": "congestion",
@@ -71,6 +37,23 @@
    "end": null,
    "updated": "2026-12-16T14:52:25.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596699",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134275",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "M4",
+   "title": "Now clear, Eastbound",
+   "detail": "J32 Coryton",
+   "lat": 51.526028,
+   "lon": -3.245489,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-16T17:53:00.000Z",
+   "end": null,
+   "updated": "2026-12-16T17:53:25.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596701",
    "active": true
   },
   {
