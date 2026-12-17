@@ -1,27 +1,10 @@
 {
- "updated": "2026-12-17T18:01:04.352Z",
+ "updated": "2026-12-17T18:30:53.975Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
-  {
-   "id": "tw-RNMDA_2026134314",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Eastbound, J33 Capel Llanilltern",
-   "detail": "Congestion · offslip · Delays possible",
-   "lat": 51.506802,
-   "lon": -3.308591,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-17T17:36:00.000Z",
-   "end": null,
-   "updated": "2026-12-17T17:36:09.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596740",
-   "active": true
-  },
   {
    "id": "tw-RNMDA_2026134312",
    "src": "Traffic Wales",
@@ -40,23 +23,6 @@
    "active": true
   },
   {
-   "id": "tw-RNMDA_2026134313",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Westbound, J33 Capel Llanilltern",
-   "detail": "Congestion · offslip · Delays possible",
-   "lat": 51.506802,
-   "lon": -3.308591,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-17T16:22:00.000Z",
-   "end": null,
-   "updated": "2026-12-17T16:22:57.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596739",
-   "active": true
-  },
-  {
    "id": "tw-RNMDA_2026134311",
    "src": "Traffic Wales",
    "kind": "congestion",
@@ -71,40 +37,6 @@
    "end": null,
    "updated": "2026-12-17T15:48:33.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596737",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134308",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "A4232",
-   "title": "Northbound, A48 Interchange to M4 J33 Capel Llanilltern",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.489201,
-   "lon": -3.28856,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-17T14:46:00.000Z",
-   "end": null,
-   "updated": "2026-12-17T14:46:23.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596733",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134310",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "A470",
-   "title": "Now clear, Southbound",
-   "detail": "Taff's Well to Nantgarw",
-   "lat": 51.549026,
-   "lon": -3.268155,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-17T17:54:00.000Z",
-   "end": null,
-   "updated": "2026-12-17T17:54:44.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596741",
    "active": true
   },
   {
