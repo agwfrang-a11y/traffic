@@ -1,27 +1,10 @@
 {
- "updated": "2026-12-17T12:31:16.167Z",
+ "updated": "2026-12-17T13:01:03.959Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
-  {
-   "id": "tw-RNMDA_2026134299",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "A4232",
-   "title": "Now clear, Southbound",
-   "detail": "M4 J33 Capel Llanilltern to St Fagans",
-   "lat": 51.495197,
-   "lon": -3.294911,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-17T12:15:00.000Z",
-   "end": null,
-   "updated": "2026-12-17T12:15:05.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596732",
-   "active": true
-  },
   {
    "id": "tw-RNMDA_2026133876",
    "src": "Traffic Wales",
