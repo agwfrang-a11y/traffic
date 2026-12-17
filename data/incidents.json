@@ -1,44 +1,10 @@
 {
- "updated": "2026-12-16T22:59:12.980Z",
+ "updated": "2026-12-17T06:01:03.460Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
-  {
-   "id": "tw-RNMDA_2026134176",
-   "src": "Traffic Wales",
-   "kind": "roadworks",
-   "road": "M4",
-   "title": "Westbound, J25A Grove Park",
-   "detail": "Cyclic maintenance · Offslip closed · Diversions in place · 14/12/26-17/12/26 2000-0600",
-   "lat": 51.604462,
-   "lon": -2.983775,
-   "area": "newport",
-   "severity": 3,
-   "start": "2026-12-14T20:00:00.000Z",
-   "end": "2026-12-17T06:00:00.000Z",
-   "updated": "2026-12-14T20:00:00.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596593",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134175",
-   "src": "Traffic Wales",
-   "kind": "roadworks",
-   "road": "M4",
-   "title": "Westbound, J25 Caerleon to J25A Grove Park",
-   "detail": "Cyclic maintenance · Offslip closed · Diversions in place · 14/12/26-17/12/26 2000-0600",
-   "lat": 51.602306,
-   "lon": -2.97891,
-   "area": "newport",
-   "severity": 3,
-   "start": "2026-12-14T20:00:00.000Z",
-   "end": "2026-12-17T06:00:00.000Z",
-   "updated": "2026-12-14T20:00:00.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596592",
-   "active": true
-  },
   {
    "id": "tw-RNMDA_2026133876",
    "src": "Traffic Wales",
