@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:01:05.221Z",
+ "updated": "2026-12-17T08:30:52.278Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -23,23 +23,6 @@
    "active": true
   },
   {
-   "id": "tw-RNMDA_2026134294",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Eastbound, J33 Capel Llanilltern",
-   "detail": "Congestion · offslip · Delays possible",
-   "lat": 51.506802,
-   "lon": -3.308591,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-17T07:30:00.000Z",
-   "end": null,
-   "updated": "2026-12-17T07:30:55.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596719",
-   "active": true
-  },
-  {
    "id": "tw-RNMDA_2026134292",
    "src": "Traffic Wales",
    "kind": "congestion",
@@ -54,6 +37,23 @@
    "end": null,
    "updated": "2026-12-17T07:05:23.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596717",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134294",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "M4",
+   "title": "Now clear, Eastbound",
+   "detail": "J33 Capel Llanilltern",
+   "lat": 51.506802,
+   "lon": -3.308591,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-17T08:25:00.000Z",
+   "end": null,
+   "updated": "2026-12-17T08:25:21.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596719",
    "active": true
   },
   {
