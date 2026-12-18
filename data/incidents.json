@@ -1,10 +1,27 @@
 {
- "updated": "2026-12-18T16:01:10.472Z",
+ "updated": "2026-12-18T16:31:20.670Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
+  {
+   "id": "tw-RNMDA_2026134332",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A470",
+   "title": "Northbound, Coryton to Nantgarw",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.542923,
+   "lon": -3.262203,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-18T16:00:00.000Z",
+   "end": null,
+   "updated": "2026-12-18T16:00:10.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596755",
+   "active": true
+  },
   {
    "id": "tw-RNMDA_2026134330",
    "src": "Traffic Wales",
