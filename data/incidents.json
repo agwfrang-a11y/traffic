@@ -1,10 +1,44 @@
 {
- "updated": "2026-12-18T19:01:10.781Z",
+ "updated": "2026-12-18T19:31:01.460Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
+  {
+   "id": "tw-RNMDA_2026134327",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "M4",
+   "title": "Now clear, Westbound",
+   "detail": "J23A Magor to J26 Malpas",
+   "lat": 51.601833,
+   "lon": -2.92702,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-18T19:20:00.000Z",
+   "end": null,
+   "updated": "2026-12-18T19:20:10.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596759",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134333",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "M4",
+   "title": "Now clear, Westbound",
+   "detail": "J33 Capel Llanilltern",
+   "lat": 51.506802,
+   "lon": -3.308591,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-18T19:20:00.000Z",
+   "end": null,
+   "updated": "2026-12-18T19:20:05.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596760",
+   "active": true
+  },
   {
    "id": "tw-RNMDA_2026133876",
    "src": "Traffic Wales",
