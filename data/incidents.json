@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18T13:31:16.332Z",
+ "updated": "2026-12-18T14:01:13.342Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
   {
-   "id": "tw-RNMDA_2026134326",
+   "id": "tw-RNMDA_2026134327",
    "src": "Traffic Wales",
    "kind": "congestion",
-   "road": "A4232",
-   "title": "Northbound, St Fagans to M4 J33 Capel Llanilltern",
+   "road": "M4",
+   "title": "Westbound, J24 Coldra to J26 Malpas",
    "detail": "Congestion · Delays possible",
-   "lat": 51.495197,
-   "lon": -3.294911,
-   "area": "cardiff",
+   "lat": 51.596832,
+   "lon": -2.964887,
+   "area": "newport",
    "severity": 2,
-   "start": "2026-12-18T12:40:00.000Z",
+   "start": "2026-12-18T13:25:00.000Z",
    "end": null,
-   "updated": "2026-12-18T12:40:26.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596749",
+   "updated": "2026-12-18T13:25:43.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596750",
    "active": true
   },
   {
