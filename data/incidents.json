@@ -1,26 +1,8 @@
 {
- "updated": "2026-12-18T23:56:23.065Z",
+ "updated": "2026-12-19T06:00:59.990Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": [
-  {
-   "id": "tw-RNMDA_2026133876",
-   "src": "Traffic Wales",
-   "kind": "roadworks",
-   "road": "M4",
-   "title": "Both directions, J32 Coryton",
-   "detail": "Resurfacing work · roundabout Closed · Diversions in place · 02/12/26-19/12/26 2000-0600",
-   "lat": 51.526028,
-   "lon": -3.245489,
-   "area": "cardiff",
-   "severity": 3,
-   "start": "2026-12-02T20:00:00.000Z",
-   "end": "2026-12-19T06:00:00.000Z",
-   "updated": "2026-12-08T09:34:58.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596298",
-   "active": true
-  }
- ]
+ "incidents": []
 }
