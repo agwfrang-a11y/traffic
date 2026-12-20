@@ -1,26 +1,8 @@
 {
- "updated": "2026-12-19T22:31:11.088Z",
+ "updated": "2026-12-20T06:01:12.224Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": [
-  {
-   "id": "tw-RNMDA_2026134354",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "M4",
-   "title": "Now clear, Both directions",
-   "detail": "J22 Pilning/Second Severn Crossing to J30 Cardiff Gate",
-   "lat": 51.602318,
-   "lon": -2.898819,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-19T22:21:00.000Z",
-   "end": null,
-   "updated": "2026-12-19T22:21:02.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596777",
-   "active": true
-  }
- ]
+ "incidents": []
 }
