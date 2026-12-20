@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-20T07:30:54.072Z",
+ "updated": "2026-12-20T08:01:05.103Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": []
+ "incidents": [
+  {
+   "id": "tw-RNMDA_2026134356",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "M4",
+   "title": "Eastbound, J33 Capel Llanilltern",
+   "detail": "Incident · Lane closed · Delays possible",
+   "lat": 51.506802,
+   "lon": -3.308591,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-20T07:42:00.000Z",
+   "end": null,
+   "updated": "2026-12-20T07:42:53.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596778",
+   "active": true
+  }
+ ]
 }
