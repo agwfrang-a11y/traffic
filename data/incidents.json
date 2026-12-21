@@ -1,60 +1,8 @@
 {
- "updated": "2026-12-21T13:01:09.960Z",
+ "updated": "2026-12-21T13:31:06.338Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": [
-  {
-   "id": "tw-RNMDA_2026134369",
-   "src": "Traffic Wales",
-   "kind": "accident",
-   "road": "M4",
-   "title": "Westbound, J29 Castleton to J30 Cardiff Gate",
-   "detail": "Incident · Accident · Delays possible",
-   "lat": 51.546593,
-   "lon": -3.100714,
-   "area": "cardiff",
-   "severity": 3,
-   "start": "2026-12-21T11:03:00.000Z",
-   "end": null,
-   "updated": "2026-12-21T11:03:23.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596789",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134371",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Eastbound, J30 Cardiff Gate to J26 Malpas",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.557529,
-   "lon": -3.04677,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-21T12:53:00.000Z",
-   "end": null,
-   "updated": "2026-12-21T12:53:35.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596791",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134370",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "A4232",
-   "title": "Northbound, St Fagans to M4 J33 Capel Llanilltern",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.495197,
-   "lon": -3.294911,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-21T11:12:00.000Z",
-   "end": null,
-   "updated": "2026-12-21T11:12:22.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596790",
-   "active": true
-  }
- ]
+ "incidents": []
 }
