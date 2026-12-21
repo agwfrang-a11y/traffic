@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:01:11.171Z",
+ "updated": "2026-12-21T12:31:01.838Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -23,23 +23,6 @@
    "active": true
   },
   {
-   "id": "tw-RNMDA_2026134367",
-   "src": "Traffic Wales",
-   "kind": "accident",
-   "road": "M4",
-   "title": "Eastbound, J32 Coryton to J30 Cardiff Gate",
-   "detail": "Incident · Accident · Delays possible",
-   "lat": 51.546021,
-   "lon": -3.191528,
-   "area": "cardiff",
-   "severity": 3,
-   "start": "2026-12-21T10:08:00.000Z",
-   "end": null,
-   "updated": "2026-12-21T10:08:03.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596787",
-   "active": true
-  },
-  {
    "id": "tw-RNMDA_2026134370",
    "src": "Traffic Wales",
    "kind": "congestion",
@@ -54,23 +37,6 @@
    "end": null,
    "updated": "2026-12-21T11:12:22.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596790",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134368",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "A470",
-   "title": "Southbound, Taff's Well to Coryton",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.5313,
-   "lon": -3.253375,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-21T10:40:00.000Z",
-   "end": null,
-   "updated": "2026-12-21T10:40:38.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596788",
    "active": true
   }
  ]
