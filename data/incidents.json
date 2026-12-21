@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-21T21:01:10.902Z",
+ "updated": "2026-12-21T21:20:05.229Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": []
+ "incidents": [
+  {
+   "id": "tw-RNMDA_2026134381",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "M4",
+   "title": "Now clear, Westbound",
+   "detail": "J24 Coldra to J25 Caerleon",
+   "lat": 51.59536,
+   "lon": -2.948279,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-21T21:05:00.000Z",
+   "end": null,
+   "updated": "2026-12-21T21:05:05.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596806",
+   "active": true
+  }
+ ]
 }
