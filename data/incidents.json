@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:30:57.097Z",
+ "updated": "2026-12-21T11:01:28.606Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -20,6 +20,23 @@
    "end": null,
    "updated": "2026-12-21T10:08:03.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596787",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134368",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A470",
+   "title": "Southbound, Taff's Well to Coryton",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.5313,
+   "lon": -3.253375,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-21T10:40:00.000Z",
+   "end": null,
+   "updated": "2026-12-21T10:40:38.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596788",
    "active": true
   }
  ]
