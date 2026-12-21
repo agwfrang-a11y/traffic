@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-21T10:01:07.595Z",
+ "updated": "2026-12-21T10:30:57.097Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": []
+ "incidents": [
+  {
+   "id": "tw-RNMDA_2026134367",
+   "src": "Traffic Wales",
+   "kind": "accident",
+   "road": "M4",
+   "title": "Eastbound, J32 Coryton to J30 Cardiff Gate",
+   "detail": "Incident · Accident · Delays possible",
+   "lat": 51.546021,
+   "lon": -3.191528,
+   "area": "cardiff",
+   "severity": 3,
+   "start": "2026-12-21T10:08:00.000Z",
+   "end": null,
+   "updated": "2026-12-21T10:08:03.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596787",
+   "active": true
+  }
+ ]
 }
