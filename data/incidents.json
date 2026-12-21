@@ -1,24 +1,41 @@
 {
- "updated": "2026-12-21T19:01:09.526Z",
+ "updated": "2026-12-21T19:30:55.533Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
  "incidents": [
   {
+   "id": "tw-RNMDA_2026134376",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "A4232",
+   "title": "Now clear, Northbound",
+   "detail": "St Fagans to M4 J33 Capel Llanilltern",
+   "lat": 51.495197,
+   "lon": -3.294911,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-21T19:15:00.000Z",
+   "end": null,
+   "updated": "2026-12-21T19:15:16.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596802",
+   "active": true
+  },
+  {
    "id": "tw-RNMDA_2026134377",
    "src": "Traffic Wales",
-   "kind": "congestion",
+   "kind": "incident",
    "road": "A470",
-   "title": "Westbound, Nantgarw",
-   "detail": "Congestion · offslip · Delays possible",
+   "title": "Now clear, Westbound",
+   "detail": "Nantgarw",
    "lat": 51.562199,
    "lon": -3.269999,
    "area": "cardiff",
    "severity": 2,
-   "start": "2026-12-21T17:25:00.000Z",
+   "start": "2026-12-21T19:15:00.000Z",
    "end": null,
-   "updated": "2026-12-21T17:25:48.000Z",
+   "updated": "2026-12-21T19:15:22.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596800",
    "active": true
   }
