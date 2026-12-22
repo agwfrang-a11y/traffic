@@ -1,43 +1,8 @@
 {
- "updated": "2026-12-22T19:01:08.025Z",
+ "updated": "2026-12-22T19:30:53.525Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": [
-  {
-   "id": "tw-RNMDA_2026134391",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "A470",
-   "title": "Now clear, Northbound",
-   "detail": "Coryton to Nantgarw",
-   "lat": 51.542923,
-   "lon": -3.262203,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-22T18:45:00.000Z",
-   "end": null,
-   "updated": "2026-12-22T18:45:06.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596816",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134388",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "M4",
-   "title": "Now clear, Westbound",
-   "detail": "Prince of Wales Bridge to J26 Malpas",
-   "lat": 51.591202,
-   "lon": -2.852181,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-22T18:50:00.000Z",
-   "end": null,
-   "updated": "2026-12-22T18:50:40.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596811",
-   "active": true
-  }
- ]
+ "incidents": []
 }
