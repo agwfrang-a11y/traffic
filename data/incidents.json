@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-22T14:01:09.497Z",
+ "updated": "2026-12-22T14:30:53.973Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": []
+ "incidents": [
+  {
+   "id": "tw-RNMDA_2026134388",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "M4",
+   "title": "Westbound, J23 Rogiet to J24 Coldra",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.58905,
+   "lon": -2.845974,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-22T14:08:00.000Z",
+   "end": null,
+   "updated": "2026-12-22T14:08:59.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596811",
+   "active": true
+  }
+ ]
 }
