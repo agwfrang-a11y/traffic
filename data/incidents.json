@@ -1,8 +1,43 @@
 {
- "updated": "2026-12-23T11:30:57.259Z",
+ "updated": "2026-12-23T12:01:18.178Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": []
+ "incidents": [
+  {
+   "id": "tw-RNMDA_2026134397",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "M4",
+   "title": "Eastbound, J24 Coldra to J23A Magor",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.597923,
+   "lon": -2.878584,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-23T11:39:00.000Z",
+   "end": null,
+   "updated": "2026-12-23T11:39:42.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596822",
+   "active": true
+  },
+  {
+   "id": "tw-RNMDA_2026134396",
+   "src": "Traffic Wales",
+   "kind": "congestion",
+   "road": "A4232",
+   "title": "Northbound, A48 Interchange to M4 J33 Capel Llanilltern",
+   "detail": "Congestion · Delays possible",
+   "lat": 51.489201,
+   "lon": -3.28856,
+   "area": "cardiff",
+   "severity": 2,
+   "start": "2026-12-23T11:29:00.000Z",
+   "end": null,
+   "updated": "2026-12-23T11:29:08.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596821",
+   "active": true
+  }
+ ]
 }
