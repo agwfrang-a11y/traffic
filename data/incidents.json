@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:31:01.475Z",
+ "updated": "2026-12-23T16:01:13.122Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -20,23 +20,6 @@
    "end": null,
    "updated": "2026-12-23T12:11:08.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596823",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134396",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "A4232",
-   "title": "Northbound, A48 Interchange to M4 J33 Capel Llanilltern",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.489201,
-   "lon": -3.28856,
-   "area": "cardiff",
-   "severity": 2,
-   "start": "2026-12-23T11:29:00.000Z",
-   "end": null,
-   "updated": "2026-12-23T11:29:08.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596821",
    "active": true
   }
  ]
