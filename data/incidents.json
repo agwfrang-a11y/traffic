@@ -1,26 +1,8 @@
 {
- "updated": "2026-12-23T20:01:07.892Z",
+ "updated": "2026-12-23T20:31:14.363Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": [
-  {
-   "id": "tw-RNMDA_2026134398",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Westbound, J24 Coldra to J26 Malpas",
-   "detail": "Congestion",
-   "lat": 51.596832,
-   "lon": -2.964887,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-23T12:11:00.000Z",
-   "end": null,
-   "updated": "2026-12-23T12:11:08.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596823",
-   "active": true
-  }
- ]
+ "incidents": []
 }
