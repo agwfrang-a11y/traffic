@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:30:54.905Z",
+ "updated": "2026-12-23T13:01:08.961Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -20,23 +20,6 @@
    "end": null,
    "updated": "2026-12-23T12:11:08.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596823",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134397",
-   "src": "Traffic Wales",
-   "kind": "congestion",
-   "road": "M4",
-   "title": "Eastbound, J24 Coldra to J23A Magor",
-   "detail": "Congestion · Delays possible",
-   "lat": 51.597923,
-   "lon": -2.878584,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-23T11:39:00.000Z",
-   "end": null,
-   "updated": "2026-12-23T11:39:42.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596822",
    "active": true
   },
   {
