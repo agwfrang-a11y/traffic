@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-28T16:30:57.995Z",
+ "updated": "2026-12-28T17:01:14.017Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": []
+ "incidents": [
+  {
+   "id": "tw-RNMDA_2026134432",
+   "src": "Traffic Wales",
+   "kind": "incident",
+   "road": "M4",
+   "title": "Now clear, Eastbound",
+   "detail": "J28 Tredegar Park to J26 Malpas",
+   "lat": 51.585602,
+   "lon": -3.034185,
+   "area": "newport",
+   "severity": 2,
+   "start": "2026-12-28T16:50:00.000Z",
+   "end": null,
+   "updated": "2026-12-28T16:50:05.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596850",
+   "active": true
+  }
+ ]
 }
