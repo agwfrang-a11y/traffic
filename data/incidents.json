@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:30:58.406Z",
+ "updated": "2026-12-30T16:01:03.253Z",
  "sources": [
   "Traffic Wales"
  ],
@@ -20,23 +20,6 @@
    "end": null,
    "updated": "2026-12-30T15:22:00.000Z",
    "url": "https://traffic.wales/road-traffic-alerts/596882",
-   "active": true
-  },
-  {
-   "id": "tw-RNMDA_2026134460",
-   "src": "Traffic Wales",
-   "kind": "incident",
-   "road": "M4",
-   "title": "Now open, Eastbound",
-   "detail": "J24 Coldra to J23A Magor",
-   "lat": 51.597923,
-   "lon": -2.878584,
-   "area": "newport",
-   "severity": 2,
-   "start": "2026-12-30T15:20:00.000Z",
-   "end": null,
-   "updated": "2026-12-30T15:20:09.000Z",
-   "url": "https://traffic.wales/road-traffic-alerts/596881",
    "active": true
   }
  ]
