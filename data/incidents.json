@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-30T14:31:00.974Z",
+ "updated": "2026-12-30T15:01:07.284Z",
  "sources": [
   "Traffic Wales"
  ],
  "errors": [],
- "incidents": []
+ "incidents": [
+  {
+   "id": "tw-RNMDA_2026134460",
+   "src": "Traffic Wales",
+   "kind": "accident",
+   "road": "M4",
+   "title": "Eastbound, J24 Coldra to J23A Magor",
+   "detail": "Incident · Accident · Delays possible",
+   "lat": 51.597923,
+   "lon": -2.878584,
+   "area": "newport",
+   "severity": 3,
+   "start": "2026-12-30T14:25:00.000Z",
+   "end": null,
+   "updated": "2026-12-30T14:25:51.000Z",
+   "url": "https://traffic.wales/road-traffic-alerts/596881",
+   "active": true
+  }
+ ]
 }
